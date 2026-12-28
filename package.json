@@ -1,0 +1,12 @@
+{
+  "name": "vci-evidence-lab",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node demo.cjs",
+    "test": "node --test test.cjs"
+  }
+}
